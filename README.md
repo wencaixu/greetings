@@ -1,0 +1,2 @@
+# greetings
+Go Module
